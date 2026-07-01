@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.prefect/
+unprepared_data/
+prepared_data/
+prepared_data_archive/
+.env
